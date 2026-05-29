@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffccd1;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #f60069;
+}
+
+.principal {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.lado-camera,
+.lado-galeria {
+    flex: 1;
+    min-width: 320px;
+}
+
+.lado-galeria {
+    padding: 10px;
+}
+
+.camera-area {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+video {
+    width: 420px;
+    height: auto;
+    border-radius: 12px;
+    border: solid 3px #4d4a4b;
+}
+
+button {
+    padding: 12px 18px;
+    margin: 10px;
+    border: none;
+    background-color: #ff41a1;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff0f8b;
+    transform: scale(1.05);
+}
+
+.buttons {
+    text-align: center;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.foto-container {
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    width: 220px;
+}
+
+.foto-container img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #4d4a4b;
+}
+
+.botoes-foto {
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.botoes-foto button {
+    margin: 0;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.btn-remover {
+    background-color: #dc3545;
+}
+
+.btn-remover:hover {
+    background-color: #b02a37;
+}
+
+.btn-download {
+    background-color: #28a745;
+}
+
+.btn-download:hover {
+    background-color: #1e7e34;
+}
+
+@media (max-width: 900px) {
+
+    .principal {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    video {
+        width: 100%;
+        max-width: 420px;
+    }
+
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captura de Fotos</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1> Captura de Fotos</h1>
+
+        <div class="principal">
+
+            <div class="lado-camera">
+
+                <div class="camera-area">
+                    <video id="video" autoplay></video>
+                    <canvas id="canvas" style="display: none;"></canvas>
+                </div>
+
+                <div class="buttons">
+                    <button id="btnIniciar">Iniciar Câmera</button>
+                    <button id="btnFoto">Tirar Foto</button>
+                    <button id="btnDownloadTodas">Download de Todas</button>
+                </div>
+
+            </div>
+
+            <div class="lado-galeria">
+
+                <h2>Galeria de Fotos</h2>
+
+                <div id="galeria" class="galeria"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/scripts.js"></script>
+
+</body>
+
+</html>
